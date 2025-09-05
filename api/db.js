@@ -14,7 +14,7 @@ dotenv.config()
 const BD = new Pool({
     user: 'postgres',
     host: 'localhost',
-    database: 'gfp',
+    database: 'bd_gfp',
     password: 'admin',
     port: 5432,
 })

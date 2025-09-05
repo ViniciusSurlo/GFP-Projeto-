@@ -6,8 +6,8 @@ class rotasContas {
 		
 		try {
 			const contas = await BD.query(`
-                INSERT INTO contas (nome, tipo_conta, saldo, conta_padrao) 
-                    VALUES ($1, $2, $3, $4) RETURNING *`,
+                INSERT INTO contas (nome, tipo_conta, saldo, ativo, conta_padrao) 
+                    VALUES ($1, $2, $3, true, $4) RETURNING *`,
 				[nome, tipo_conta, saldo, conta_padrao]
 			);
 

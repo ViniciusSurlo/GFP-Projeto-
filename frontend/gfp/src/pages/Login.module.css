@@ -7,7 +7,7 @@
   align-items: center;
   justify-content: center;
   min-height: 100vh; /* Full height */
-  background: linear-gradient(to bottom, #2c3e50, #3498db); /* Example gradient blue */
+  background: linear-gradient(to bottom, #8470FF, #ac54ff); /* Example gradient blue */
   padding: 20px;
   box-sizing: border-box; /* Include padding in width/height calculation */
   font-family: sans-serif; /* Choose a suitable font */
@@ -65,7 +65,7 @@
 .title {
   font-size: 1.5em;
   margin-bottom: 25px;
-  color: #333;
+  color: #8470FF;
   font-weight: 600;
   text-align: center;
 }
@@ -87,7 +87,7 @@
   left: 12px;
   top: 50%;
   transform: translateY(-50%);
-  color: #888; /* Icon color */
+  color: #8470FF; /* Icon color */
   font-size: 1.2em;
 }
 
@@ -128,7 +128,7 @@
   background: none;
   border: none;
   cursor: pointer;
-  color: #888;
+  color: #8470FF;
   font-size: 1.3em;
   padding: 5px; /* Easier click target */
   display: flex; /* Helps center icon */
@@ -142,7 +142,7 @@
 /* Forgot password link */
 .forgotPassword {
   font-size: 0.9em;
-  color: #2a6f97; /* Link blue color */
+  color: #8470FF; /* Link blue color */
   text-decoration: none;
 }
 
@@ -154,7 +154,7 @@
 .submitButton {
   width: 100%;
   padding: 12px;
-  background: linear-gradient(to right, #2a6f97, #1e4c7a); /* Button gradient */
+  background: linear-gradient(to right, #8470FF, #9c5ceb); /* Button gradient */
   color: #ffffff;
   border: none;
   border-radius: 8px;
@@ -168,7 +168,7 @@
 }
 
 .submitButton:hover {
-  background: linear-gradient(to right, #1e4c7a, #2a6f97); /* Darker gradient on hover */
+  background: linear-gradient(to right, #8470FF, #7138ae); /* Darker gradient on hover */
   box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
 }
 
@@ -185,7 +185,7 @@
 }
 
 .signupLink {
-  color: #2a6f97; /* Link blue color */
+  color: #8470FF; /* Link blue color */
   font-weight: bold;
   text-decoration: none;
 }
